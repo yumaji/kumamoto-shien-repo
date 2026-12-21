@@ -221,9 +221,6 @@
   .caution ul{margin:8px 0 0 1.2em;font-size:.86rem;color:var(--ink)}
   .caution li{margin-top:4px}
   /* 地震のお知らせ（注意ボックスをページの先頭で使うときの調整） */
-  .caution.jishin{margin-top:8px}
-  .caution.jishin p{margin-top:8px;font-size:.86rem;color:var(--ink)}
-  .caution.jishin .src{font-size:.78rem;color:var(--ink-soft)}
 
   /* ほかの災害で被災された方へ */
   .others{
@@ -289,21 +286,10 @@
 
 <div class="main-in">
 
-  <!-- 11/19 の地震（震度5弱）のお知らせ。気象庁の注意期間（1週間程度）が過ぎたら見直す（ops-reminder.py の PHASES） -->
-  <div class="caution jishin" id="jishin1119">
-    <h2>11月19日の震度5弱のあとも、地震の多い状態が続いています</h2>
-    <p>11月19日午前2時22分ごろ、熊本県天草・芦北地方を震源とする地震（マグニチュード5.7）があり、水俣市・芦北町・津奈木町・あさぎり町・球磨村で震度5弱を観測しました。その後の2日間で、震度1以上の地震が74回起きています。気象庁は7月の熊本地震の一連の活動とみており、<strong>天草・芦北地方などでは平常時より地震の多い状態が当分続く</strong>として、揺れへの備えを続けるよう呼びかけています（11月26日）。12月3日にも、八代市・宇城市などで震度4の揺れを観測しました。</p>
-    <ul>
-      <li>地震で傷んだ家や、ブルーシートで応急処置をした屋根は、強い揺れでさらに壊れるおそれがあります。危ないと感じたら無理に家に入らないなど、身の安全を優先してください。</li>
-      <li>新たに被害が出た場合は、片付けや修理の前に写真を撮り、お住まいの市町村にご相談ください。11月19日の地震では、芦北町・津奈木町で瓦の落下や外壁のひび割れなどの被害が出ています。</li>
-    </ul>
-    <p class="src">気象庁の発表と報道（11月19日・26日、12月3日）にもとづいています。最新の情報は<a href="https://www.jma.go.jp/jma/menu/20260728_kumamoto_jishin.html" target="_blank" rel="noopener">気象庁の熊本地震の情報</a>でご確認ください。</p>
-  </div>
-
   <!-- 被災者向け：住まいと生活の再建。金額・期限は熊本県・各市町村・総務省ガイドブックで確認 -->
   <section id="hisaisha" class="for-hisaisha" data-cat="hisaisha">
     <div class="sec-head"><h2>住まいと生活の再建</h2><span class="tag life">被災された方へ</span></div>
-    <p class="sec-lead">熊本県内で住まいに被害を受けた方が使える制度です。12月1日時点で、住宅の応急修理の完了期限は<strong>すべての市町村で2028年1月27日</strong>になりました。り災証明書は熊本市（2027年3月31日まで）や八代市（2027年1月29日まで）などで受付が続く一方、11月30日で締め切った市町村も多くあります。公費解体は<strong>12月中に締め切る市町村が多い</strong>ため、お住まいの市町村の期限を<a href="#kigen">市町村ごとの期限の一覧</a>でご確認ください。</p>
+    <p class="sec-lead">熊本県内で住まいに被害を受けた方が使える制度です。12月1日時点で、住宅の応急修理の完了期限は<strong>すべての市町村で2028年1月27日</strong>になりました。り災証明書は熊本市（2027年3月31日まで）や八代市（2027年1月29日まで）などで受付が続く一方、11月30日で締め切った市町村も多くあります。公費解体は<strong>12月25日・28日に締め切る市町村</strong>があり、市町村の窓口は年末年始（12月29日〜1月3日）に休むところが多いため、お住まいの市町村の期限を<a href="#kigen">市町村ごとの期限の一覧</a>で早めにご確認ください。</p>
     <div class="caution">
       <h3>申請する順番にご注意ください</h3>
       <ul>
@@ -346,7 +332,7 @@
       </div>
       <div class="card">
         <h3><span class="who">各市町村</span>被災家屋等の公費解体</h3>
-        <p>り災証明書で半壊以上と判定された家屋等を、所有者の申請にもとづいて市町村が解体・撤去します。受付期間は市町村ごとに違い、<strong>12月中に締め切る市町村が多くあります</strong>（大津町・芦北町は12月18日、美里町は12月25日、水俣市・合志市・菊陽町・西原村・益城町は12月28日まで。天草市は12月10日で締め切りました）。熊本市・八代市・宇土市・宇城市・氷川町は2027年3月31日まで受け付けています（熊本市は12月2日に延長）。お住まいの市町村の期限を<a href="#kigen">市町村ごとの期限の一覧</a>でご確認ください。</p>
+        <p>り災証明書で半壊以上と判定された家屋等を、所有者の申請にもとづいて市町村が解体・撤去します。受付期間は市町村ごとに違い、<strong>年内に締め切る市町村があります</strong>（美里町は12月25日、水俣市・合志市・菊陽町・西原村・益城町は12月28日まで。天草市は12月10日、大津町・芦北町は12月18日で締め切りました）。熊本市・八代市・宇土市・宇城市・氷川町は2027年3月31日まで受け付けています（熊本市は12月2日に延長）。お住まいの市町村の期限を<a href="#kigen">市町村ごとの期限の一覧</a>でご確認ください。</p>
         <p class="note">※すでに自分で解体した場合も、費用の償還を申請できます。ただし償還されるのは市町村が決めた額で、支払った全額とは限りません。解体業者との契約日に期限を設けている市町村もあります（宇土市は11月27日まで、芦北町は11月30日までに契約したもの。熊本市は契約日の期限をなくし、償還の申請を2027年3月31日まで受け付けています）。</p>
       </div>
       <div class="card">
@@ -362,7 +348,7 @@
     </div>
 
     <div class="kigen" id="kigen">
-      <h3 id="kigen-h">市町村ごとの期限の一覧（12月17日時点）</h3>
+      <h3 id="kigen-h">市町村ごとの期限の一覧（12月21日時点）</h3>
       <p>災害救助法が適用された21市町村の、り災証明書と公費解体の期限です。住宅の応急修理の完了期限は、すべての市町村で2028年1月27日です。<strong>「期限の記載なし」は、もとにした資料に期限が載っていないという意味で、受付が続いているとは限りません。</strong>必ずお住まいの市町村の窓口でご確認ください。</p>
       <table aria-labelledby="kigen-h">
         <thead>
@@ -371,28 +357,28 @@
         <tbody>
             <tr><th scope="row">熊本市</th><td>2027年3月31日まで</td><td>2027年3月31日まで（延長。要予約。書類がそろわなくても申請でき、足りない書類は5月31日まで。自費解体の償還も3月31日まで）</td></tr>
             <tr><th scope="row">八代市</th><td>窓口は2027年1月29日、オンラインは1月31日まで</td><td>2027年3月31日まで（要予約）</td></tr>
-            <tr><th scope="row">水俣市</th><td>発災から6か月以内</td><td>12月28日まで</td></tr>
+            <tr><th scope="row">水俣市</th><td>発災から6か月以内</td><td><strong>12月28日まで</strong></td></tr>
             <tr><th scope="row">山鹿市</th><td><span class="end">終了（原則、発災から3か月以内）</span></td><td>案内の記載なし</td></tr>
             <tr><th scope="row">菊池市</th><td><span class="end">終了（11月30日）</span></td><td>期限の記載なし</td></tr>
             <tr><th scope="row">宇土市</th><td>期限の記載なし</td><td>2027年3月31日まで（延長。自費解体は11月27日までに契約したものを12月28日まで）</td></tr>
             <tr><th scope="row">上天草市</th><td><span class="end">受付中の一覧から外れた</span>（窓口に確認を）</td><td><span class="end">受付終了</span>（自費解体は2027年1月29日まで）</td></tr>
             <tr><th scope="row">宇城市</th><td>期限の記載なし</td><td>2027年3月31日まで</td></tr>
             <tr><th scope="row">天草市</th><td>期限の記載なし</td><td><span class="end">終了（12月10日）</span></td></tr>
-            <tr><th scope="row">合志市</th><td>期限の記載なし</td><td>12月28日まで</td></tr>
-            <tr><th scope="row">美里町</th><td><span class="end">終了（10月30日）</span></td><td>12月25日まで（延長）</td></tr>
-            <tr><th scope="row">大津町</th><td><span class="end">終了（11月30日）</span></td><td><strong>12月18日まで</strong></td></tr>
-            <tr><th scope="row">菊陽町</th><td><span class="end">終了（11月30日）</span></td><td>12月28日まで</td></tr>
-            <tr><th scope="row">西原村</th><td>期限の記載なし</td><td>12月28日まで（平日のみ）</td></tr>
+            <tr><th scope="row">合志市</th><td>期限の記載なし</td><td><strong>12月28日まで</strong></td></tr>
+            <tr><th scope="row">美里町</th><td><span class="end">終了（10月30日）</span></td><td><strong>12月25日まで</strong>（延長）</td></tr>
+            <tr><th scope="row">大津町</th><td><span class="end">終了（11月30日）</span></td><td><span class="end">終了（12月18日）</span></td></tr>
+            <tr><th scope="row">菊陽町</th><td><span class="end">終了（11月30日）</span></td><td><strong>12月28日まで</strong></td></tr>
+            <tr><th scope="row">西原村</th><td>期限の記載なし</td><td><strong>12月28日まで</strong>（平日のみ）</td></tr>
             <tr><th scope="row">御船町</th><td><span class="end">終了（窓口10月30日、オンライン10月31日）</span></td><td>期限の記載なし</td></tr>
             <tr><th scope="row">嘉島町</th><td><span class="end">終了（11月30日）</span></td><td>申請相談の窓口あり（要予約）</td></tr>
-            <tr><th scope="row">益城町</th><td><span class="end">終了（一次調査は10月30日、二次調査は11月30日）</span></td><td>12月28日まで（受付を再開）</td></tr>
+            <tr><th scope="row">益城町</th><td><span class="end">終了（一次調査は10月30日、二次調査は11月30日）</span></td><td><strong>12月28日まで</strong>（受付を再開）</td></tr>
             <tr><th scope="row">甲佐町</th><td>期限の記載なし</td><td>期限の記載なし</td></tr>
             <tr><th scope="row">氷川町</th><td>期限の記載なし</td><td>2027年3月31日まで（延長）</td></tr>
-            <tr><th scope="row">芦北町</th><td><span class="end">終了（11月30日）</span></td><td><strong>12月18日まで</strong>（延長。自費解体は11月30日までに契約したものを2027年2月26日まで）</td></tr>
+            <tr><th scope="row">芦北町</th><td><span class="end">終了（11月30日）</span></td><td><span class="end">終了（12月18日）</span>（自費解体は11月30日までに契約したものを2027年2月26日まで）</td></tr>
             <tr><th scope="row">津奈木町</th><td>期限の記載なし</td><td>案内の記載なし</td></tr>
         </tbody>
       </table>
-      <p class="note">※総務省 熊本行政評価事務所「生活支援窓口案内（熊本県版ガイドブック）」第20版（12月1日発行。12月17日時点の最新版）をもとに作成し、熊本市の公費解体は<a href="https://www.city.kumamoto.jp/kiji00372403/index.html" target="_blank" rel="noopener">熊本市の案内</a>（12月2日更新）で改めています。各市町村の窓口の電話番号も、<a href="https://www.soumu.go.jp/main_content/001084949.pdf" target="_blank" rel="noopener">ガイドブック（PDF）</a>に載っています。</p>
+      <p class="note">※総務省 熊本行政評価事務所「生活支援窓口案内（熊本県版ガイドブック）」第20版（12月1日発行。12月21日時点の最新版）をもとに作成し、熊本市の公費解体は<a href="https://www.city.kumamoto.jp/kiji00372403/index.html" target="_blank" rel="noopener">熊本市の案内</a>（12月2日更新）で改めています。各市町村の窓口の電話番号も、<a href="https://www.soumu.go.jp/main_content/001084949.pdf" target="_blank" rel="noopener">ガイドブック（PDF）</a>に載っています。</p>
     </div>
 
     <div class="kigen" id="gienkin">
@@ -440,10 +426,10 @@
         <p class="note">※八代市・宇土市・宇城市・氷川町に納税地のある方は、国税の申告・納付などの期限が延長されています。固定資産税・住民税・国民健康保険税（料）などの減免や猶予は、お住まいの市町村にご相談ください。</p>
       </div>
       <div class="card">
-        <h3><span class="who">気象庁</span>地震のあとは、少ない雨でも土砂災害に警戒</h3>
-        <p>揺れの大きかった地域は地盤が緩んでいるおそれがあるため、熊本県などの市町村では、土砂災害や大雨に関する警報・注意報を<strong>通常より低い基準（暫定基準）</strong>で発表しています。いつもなら出ない程度の雨でも警報が出ることがあります。</p>
-        <p class="note">※警報や避難情報が出たら、早めに避難してください。ブルーシートで応急処置をした屋根や、傾いた擁壁・斜面の近くは特に注意が必要です。</p>
-        <a class="go" href="https://www.jma.go.jp/jma/press/2607/28c/20260728_zantei.html" target="_blank" rel="noopener">気象庁の発表</a>
+        <h3><span class="who">気象庁</span>地震の多い状態が続く地域では、揺れと土砂災害に備えを</h3>
+        <p>熊本地震の活動域では、<strong>平常時より地震の多い状態が当分続く</strong>とみられています（気象庁、11月26日）。11月19日には天草・芦北地方を震源とする地震で震度5弱、12月3日には八代市・宇城市などで震度4を観測しました。また、揺れの大きかった地域は地盤が緩んでいるおそれがあるため、土砂災害などの警報・注意報を<strong>通常より低い基準（暫定基準）</strong>で発表しており、いつもより少ない雨でも出ることがあります。</p>
+        <p class="note">※傷んだ家やブルーシートで応急処置をした屋根は、強い揺れや大雨でさらに壊れるおそれがあります。危ないと感じたら無理に家に入らず、警報や避難情報が出たら早めに避難してください。新たに被害が出たときは、片付けや修理の前に写真を撮り、お住まいの市町村にご相談ください。</p>
+        <a class="go" href="https://www.jma.go.jp/jma/menu/20260728_kumamoto_jishin.html" target="_blank" rel="noopener">気象庁の熊本地震の情報</a>
       </div>
       <div class="card">
         <h3><span class="who">消費者庁 ／ 国民生活センター</span>屋根修理などの訪問業者に注意</h3>
